@@ -42,7 +42,7 @@ List of all commands:
 | **GET_CAMERA_STATE** | int _deviceId_ | boolean _state_ |
 | **SET_CAMERA_STATE** | int _deviceId_, boolean _state_ | **-** |
 | **GET_CAMERA_IMAGE** | int _deviceId_ | BufferedImage _image_ |
-| **RECORD_FOR** | int _deviceId_, long _duration_ | **-** |
+| **RECORD_FOR** | int _deviceId_, long _durationSeconds_ | **-** |
 | **GET_LPG_CONCENTRATION** | int _deviceId_ | double _concentration_ |
 | **GET_METHANE_CONCENTRATION** | int _deviceId_ | double _concentration_ |
 | **GET_ETHANE_CONCENTRATION** | int _deviceId_ | double _concentration_ |
