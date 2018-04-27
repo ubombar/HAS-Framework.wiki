@@ -1,6 +1,6 @@
 
 List of all commands:
-###
+### Usable Commands Without Developer Mode:
 | Command Name  | Command Arguments | Response Data Structure  |
 | :---- | :---- | :---- |
 | **GET_CONFIG** | **-** | Config _config_ |
@@ -30,3 +30,22 @@ List of all commands:
 | **GET_GAS_DATA** | TimeStamp _first_, TimeStamp _last_, long _resolution_ | int[] _ipgvalues_, int[] _methanevalues_, int[] _ethanevalues_, int[] _propanevalues_, int[] _co2values_, int[] _smokevalues_ |
 | **GET_CONSUMPTION_DATA** | TimeStamp _first_, TimeStamp _last_, long _resolution_ | int[] _values_ |
 | **UPDATE_CONSUMPTION_DATABASE** | **-** | **-** |
+| **UPDATE_CONSUMPTION_DATABASE** | **-** | **-** |
+
+### Usable Commands With Developer Mode:
+| Command Name  | Command Arguments | Response Data Structure  |
+| :---- | :---- | :---- |
+| **SET_CONFIG** | **-** | Config _config_ |
+| **SET_TEMPERATURE** | int _deviceId_ | double _temp_ |
+| **SET_DISTANE** | int _deviceId_ | double _distance_ |
+| **SET_INTRUSION_TIME_STAMP**| int _deviceId_ | TimeStamp _timeStamp_ |
+| **SET_BUTTON_STATE** | int _deviceId_ | boolean _state_ |
+| **SET_LIGHT_INTENSITY** | int _deviceId_ | double _intensity_ |
+| **GET_LIGHT_STATE** | int _deviceId_ | boolean _state_ |
+| **GET_FAN_STATE** | int _deviceId_ | boolean _state_ |
+| **GET_HEATER_STATE** | int _deviceId_ | boolean _state_ |
+| **SET_HEATER_STATE** | int _deviceId_, boolean _state_ | **-** |
+| **GET_CAMERA_STATE** | int _deviceId_ | boolean _state_ |
+| **GET_CAMERA_IMAGE** | int _deviceId_ | BufferedImage _image_ |
+
+
