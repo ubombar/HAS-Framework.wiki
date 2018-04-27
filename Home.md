@@ -15,42 +15,10 @@ To create a server and wait for a client to connect:
 ###
 `NetworkConnection serverSideConnection = NetworkConnectionFactory.waitForClientConnection();`
 ### Commands
-Commands are used for getting a specific data or executing a function with arguments. A Command object can be constructed by [Command](https://github.com/Bombar4545/HAS-Framework/blob/master/src/com/has/base/Command.java)'s constructor or by [CommandFactory](). Command objects can also fetched or send through network and for that purpose [NetworkConnection](https://github.com/Bombar4545/HAS-Framework/blob/master/src/com/has/network/NetworkConnection.java) objects are used.
+Commands are used for getting a specific data or executing a function with arguments. A Command object can be constructed by [Command](https://github.com/Bombar4545/HAS-Framework/blob/master/src/com/has/base/Command.java)'s constructor or by [CommandFactory](). Command objects can also fetched or send through network and for that purpose [NetworkConnection](https://github.com/Bombar4545/HAS-Framework/blob/master/src/com/has/network/NetworkConnection.java) objects are used. List of all [Command Names](https://github.com/Bombar4545/HAS-Framework/wiki/Command-Names) can be found here.
 ###
 Possible ways of constructing commands:
 ###
 `Command turnOffTheKitchenLight = CommandFactory.changeLightState( int:deviceId, boolean:state );` 
 ###
 `Command turnOffTheKitchenLight = new Command( CommandName:commandName, DataContainer:arguments );`
-###
-List of all commands:
-###
-| Command Name  | Command Arguments | Response Data Structure  |
-| :---- | :---- | :---- |
-| **GET_CONFIG** | **-** | Config _config_ |
-| **GET_TEMPERATURE** | int _deviceId_ | double _temp_ |
-| **GET_DISTANE** | int _deviceId_ | double _distance_ |
-| **GET_INTRUSION_TIME_STAMP**| int _deviceId_ | TimeStamp _timeStamp_ |
-| **GET_BUTTON_STATE** | int _deviceId_ | boolean _state_ |
-| **GET_LIGHT_INTENSITY** | int _deviceId_ | double _intensity_ |
-| **SET_LIGHT_STATE** | int _deviceId_, boolean _state_ | **-** |
-| **GET_LIGHT_STATE** | int _deviceId_ | boolean _state_ |
-| **SET_FAN_STATE** | int _deviceId_, boolean _state_ | **-** |
-| **GET_FAN_STATE** | int _deviceId_ | boolean _state_ |
-| **GET_HEATER_STATE** | int _deviceId_ | boolean _state_ |
-| **SET_HEATER_STATE** | int _deviceId_, boolean _state_ | **-** |
-| **GET_CAMERA_STATE** | int _deviceId_ | boolean _state_ |
-| **SET_CAMERA_STATE** | int _deviceId_, boolean _state_ | **-** |
-| **GET_CAMERA_IMAGE** | int _deviceId_ | BufferedImage _image_ |
-| **RECORD_FOR** | int _deviceId_, long _durationSeconds_ | **-** |
-| **GET_LPG_CONCENTRATION** | int _deviceId_ | double _concentration_ |
-| **GET_METHANE_CONCENTRATION** | int _deviceId_ | double _concentration_ |
-| **GET_ETHANE_CONCENTRATION** | int _deviceId_ | double _concentration_ |
-| **GET_PROPANE_CONCENTRATION** | int _deviceId_ | double _concentration_ |
-| **GET_CO2_CONCENTRATION** | int _deviceId_ | double _concentration_ |
-| **GET_SMOKE_CONCENTRATION** | int _deviceId_ | double _concentration_ |
-| **GET_GAS_CONCENTRATION** | int _deviceId_ | double _lpg_, double _methane_, double _ethane_, double _propane_, double _co2_, double _smoke_|
-| **GET_TEMP_DATA** | TimeStamp _first_, TimeStamp _last_, long _resolution_ | int[] _values_ |
-| **GET_GAS_DATA** | TimeStamp _first_, TimeStamp _last_, long _resolution_ | int[] _ipgvalues_, int[] _methanevalues_, int[] _ethanevalues_, int[] _propanevalues_, int[] _co2values_, int[] _smokevalues_ |
-| **GET_CONSUMPTION_DATA** | TimeStamp _first_, TimeStamp _last_, long _resolution_ | int[] _values_ |
-| **UPDATE_CONSUMPTION_DATABASE** | **-** | **-** |
