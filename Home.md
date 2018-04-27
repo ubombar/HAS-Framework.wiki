@@ -23,7 +23,18 @@ Possible ways of constructing commands:
 ###
 `Command turnOffTheKitchenLight = new Command( CommandName:commandName, DataContainer:arguments );`
 ###
-List of all commands ( Name of the command, Arguments, Return ):
-* GET_CONFIG, (  ), ( Config:configObject )
-* GET_TEMPERATURE, ( int:deviceId ), ( double:temp )
-// Work on process
+List of all commands:
+###
+| Command Name  | Command Arguments | Response Data Structure  |
+| :---- | :---- | :---- |
+| **GET_CONFIG** | **-** | Config _config_ |
+| **GET_TEMPERATURE** | int _deviceId_ | double _temp_ |
+| **GET_DISTANE** | int _deviceId_ | double _distance_ |
+| **GET_INTRUSION_TIME_STAMP**| int _deviceId_ | TimeStamp _timeStamp_ |
+| **GET_BUTTON_STATE** | int _deviceId_ | boolean _state_ |
+| **GET_LIGHT_INTENSITY** | int _deviceId_ | double _intensity_ |
+| **SET_LIGHT_STATE** | int _deviceId_, boolean _state_ | **-** |
+| **GET_LIGHT_STATE** | int _deviceId_ | boolean _state_ |
+| **SET_FAN_STATE** | int _deviceId_, boolean _state_ | **-** |
+| **GET_FAN_STATE** | int _deviceId_ | boolean _state_ |
+| **GET_HEATER_STATE** | int _deviceId_ | boolean _state_ |
