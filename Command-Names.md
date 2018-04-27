@@ -1,5 +1,5 @@
 
-List of all commands:
+List of all commands: (Not updated yet! See the CommandName.class )
 ### Usable Commands Without Developer Mode:
 | Command Name  | Command Arguments | Response Data Structure  |
 | :---- | :---- | :---- |
