@@ -50,7 +50,7 @@ List of all commands:
 | **GET_CARBON_MONOXIDE_CONCENTRATION** | int _deviceId_ | double _concentration_ |
 | **GET_SMOKE_CONCENTRATION** | int _deviceId_ | double _concentration_ |
 | **GET_GAS_CONCENTRATION** | int _deviceId_ | double _lpg_, double _methane_, double _ethane_, double _propane_, double _co2_, double _smoke_|
-| **GET_TEMP_DATA** | TimeStamp _first_, TimeStamp _last_ | int[] _values_ |
-| **GET_GAS_DATA** | TimeStamp _first_, TimeStamp _last_ | int[] _ipgvalues_, int[] _methanevalues_, int[] _ethanevalues_, int[] _propanevalues_, int[] _co2values_, int[] _smokevalues_ |
-| **GET_CONSUMPTION_DATA** | TimeStamp _first_, TimeStamp _last_ | int[] _values_ |
+| **GET_TEMP_DATA** | TimeStamp _first_, TimeStamp _last_, long _resolution_ | int[] _values_ |
+| **GET_GAS_DATA** | TimeStamp _first_, TimeStamp _last_, long _resolution_ | int[] _ipgvalues_, int[] _methanevalues_, int[] _ethanevalues_, int[] _propanevalues_, int[] _co2values_, int[] _smokevalues_ |
+| **GET_CONSUMPTION_DATA** | TimeStamp _first_, TimeStamp _last_, long _resolution_ | int[] _values_ |
 | **UPDATE_CONSUMPTION_DATABASE** | **-** | **-** |
