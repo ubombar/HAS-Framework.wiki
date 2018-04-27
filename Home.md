@@ -47,7 +47,7 @@ List of all commands:
 | **GET_METHANE_CONCENTRATION** | int _deviceId_ | double _concentration_ |
 | **GET_ETHANE_CONCENTRATION** | int _deviceId_ | double _concentration_ |
 | **GET_PROPANE_CONCENTRATION** | int _deviceId_ | double _concentration_ |
-| **GET_CARBON_MONOXIDE_CONCENTRATION** | int _deviceId_ | double _concentration_ |
+| **GET_CO2_CONCENTRATION** | int _deviceId_ | double _concentration_ |
 | **GET_SMOKE_CONCENTRATION** | int _deviceId_ | double _concentration_ |
 | **GET_GAS_CONCENTRATION** | int _deviceId_ | double _lpg_, double _methane_, double _ethane_, double _propane_, double _co2_, double _smoke_|
 | **GET_TEMP_DATA** | TimeStamp _first_, TimeStamp _last_, long _resolution_ | int[] _values_ |
