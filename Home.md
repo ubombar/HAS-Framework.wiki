@@ -1,5 +1,5 @@
 # HAS Framework Wiki
-HAS Framework will be used as an internal library in HAS Device Application, HAS Desktop Application and HAS Home Emulator Application. This framework will contain the basic classes necessary for writing these aplications. This wiki page contains the information needed in order to understand and develop these programs.
+HAS Framework will be used as an internal library in HAS Device Application, HAS Desktop Application and HAS Home Emulator Application. This framework will contain the basic classes necessary for writing these applications. This wiki page contains the information needed in order to understand and develop these programs.
 
 ## Structure
 ### Configuration
